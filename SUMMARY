@@ -1,2 +1,1 @@
-修复 Gemini 长对话滑动/回复卡顿与内存暴涨，专为大体积可变字体与国产系统优化。
-Fix Gemini Android long-chat lag & memory bloat on variable fonts.
+修复 Gemini 长对话滑动/回复卡顿与内存暴涨。⚠️作用域仅勾选 Google（com.google.android.googlequicksearchbox），勿只勾 Gemini 壳或乱选其他 App。
